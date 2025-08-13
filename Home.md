@@ -11,5 +11,6 @@ Here is my text
 |Obi | School | 11 |
 |Ben | Agric | 32 |
 
+![alt](url)
 ## Heading 2
 ### Heading 3
